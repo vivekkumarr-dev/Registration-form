@@ -1,0 +1,278 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+  padding: 15px;
+}
+
+form {
+    border-radius: 5px;
+    padding: 20px;
+    line-height: 30px;
+    
+} 
+
+.main {
+    margin: auto;
+    width: 50%;
+    border-radius: 10px;
+    font-weight: bold;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-image: linear-gradient(to right, #e8e5f1, #f2e5e8);
+
+}
+
+.header-box {
+  display: block;
+    width: 18%;
+    align-content: center;
+    text-align: center;
+    height: 40px;
+    margin: 20px auto;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 6px 16px rgba(34, 1, 141, 0.1);
+    color: blue;
+    font-size: larger;
+    font-weight: bold;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.header {
+    height: 50px;
+    text-align: center;
+    align-content: center;
+    font-weight: bold;
+    font-size: 20px;
+    color: white;
+    background-image: linear-gradient(to right, #9b5fcf, #cc17a1);
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    margin-top: 15px;
+}
+
+.name {
+    display: flex;
+    gap: 20px;
+    font-weight: bold;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    
+    margin-bottom: 15px;
+}
+
+.firstname {
+    width: 100%;
+}
+
+.lastname {
+    width: 100%;
+}
+
+input[type=text] {
+    width: 100%;
+    height: 30px;
+    padding: 10px;
+    display: inline-block;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.dob {
+    display: flex;
+
+    flex-direction: column;
+    margin-bottom: 15px;
+
+}
+
+.dobblock {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+
+    
+}
+
+.day, .month, .year {
+    width: 100%;
+    
+}
+select {
+    width: 100%;
+    height: 30px;
+}
+.email-password {
+  display: flex;
+    gap: 20px;
+    font-weight: bold;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-bottom: 15px
+}
+
+.email {
+    width: 100%;
+}
+
+.password {
+    width: 100%;
+}
+
+.gender {
+    display: flex;
+
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.selectgender {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.address {
+    margin-bottom: 15px;
+}
+.cps {
+    display: flex;
+    justify-content: space-between;
+    line-height: 30px;
+    margin-bottom: 15px;
+}
+
+.country {
+    margin-bottom: 15px;
+}
+.hobbies-section {
+  margin-top: 20px;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+
+.section-label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #444;
+}
+
+.hobbies-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.hobbies-options label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  color: #222;
+  user-select: none;
+}
+
+.hobbies-options input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+}
+
+.qualification-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+  margin-top: 10px;
+}
+
+.qualification-table thead {
+  background: #f8f9fa;
+}
+
+.qualification-table thead th {
+  font-weight: 600;
+  font-size: 12px;
+  color: #6c757d;
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.qualification-table tbody td {
+  padding: 10px 12px;
+  font-size: 14px;
+  color: #333;
+  border-bottom: 1px solid #dee2e6;
+  vertical-align: middle;
+}
+
+.qualification-table tbody td input {
+  width: 90%;
+  padding: 6px 8px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease;
+}
+
+.qualification-table tbody td input:focus {
+  border-color: #bd1cff; /* pinkish purple focus color */
+}
+
+.qualification-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.courses {
+    display: flex;
+    flex-direction: column;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+.coursename {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.btn {
+    display: flex;
+    justify-content: end;
+}
+.button1 {
+    height: 30px;
+    width: 70px;
+    background-color: #eeeeee;
+    border-radius: 5px;
+    border: none;
+    
+}
+.button2 {
+    background-image: linear-gradient(to right, #9b5fcf, #cc17a1);
+    height: 30px;
+    width: 70px;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    
+}
+
+.footer {
+  display: block;
+    width: 18%;
+    align-content: center;
+    text-align: center;
+    height: 40px;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 6px 16px rgba(34, 1, 141, 0.1);
+    color: blue;
+    font-size: larger;
+    font-weight: bold;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin: 20px auto;
+}
